@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card-content{
+            display: flex;
+            gap: 1rem;
+        }
+        .card{
+            width: 400px;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+        img{
+            width: 400px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        .hide{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <br>
+    <div class="card-content">
+    <div class="card" ><img src="https://tse4.mm.bing.net/th/id/OIP.H0W5_LcYDiD-JU1r8AUPHQHaEK?pid=Api&P=0&h=220" alt="">
+    <h2>Nature</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae, ipsum.</p></div>
+    <div class="card"><img src="https://images.pexels.com/photos/531880/pexels-photo-531880.jpeg?cs=srgb&dl=pexels-pixabay-531880.jpg&fm=jpg" alt="">
+    <h2>Rainy</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae, ipsum.</p></div>
+    <div class="card"><img src="https://images.pexels.com/photos/2387418/pexels-photo-2387418.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260" alt="">
+    <h2>Lake</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae, ipsum.</p></div>
+    </div>
+    <br>
+    <button id="hidebtn">Hide All Cards</button>
+    <button id="showbtn">Show All Cards</button>
+    <script>
+        let showbtn =document.getElementById("showbtn");
+        let hidebtn =document.getElementById("hidebtn");
+        let cards =document.querySelector(".card-content");
+ showbtn.style.display="none";
+
+        hidebtn.addEventListener('click',()=>{
+            cards.style.display='none';
+            hidebtn.style.display= "none";
+            showbtn.style.display="block";
+        })
+
+        showbtn.addEventListener("click",()=>{
+            cards.style.display='flex';
+            hidebtn.style.display= "block";
+            showbtn.style.display="none";
+        })
+    </script>
+</body>
+</html>
